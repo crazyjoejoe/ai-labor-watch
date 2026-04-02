@@ -1,0 +1,106 @@
+Anti-AI-Layoff License (AAIL) v0.1
+
+Copyright (c) 2026 contributors to this repository
+
+Purpose
+
+This license is intended for projects that oppose the use of artificial
+intelligence to justify layoffs, suppress wages, deskill work, extract worker
+knowledge for displacement, or otherwise weaken the position, dignity, income,
+or bargaining power of workers.
+
+This license is source-available and values-based. It is not intended to be an
+OSI-approved open source license.
+
+1. Definitions
+
+"Work" means the software, source code, documentation, text, media, and other
+copyrightable material made available under this license.
+
+"You" means any individual or legal entity exercising permissions under this
+license.
+
+"AI-Driven Labor Replacement" means using software, models, automation systems,
+or agentic systems to:
+
+a. plan, justify, or execute layoffs, terminations, outsourcing, or hiring
+freezes;
+b. replace workers or materially reduce compensation by claiming that AI can do
+their work;
+c. extract worker knowledge, workflows, judgment, or data for the purpose of
+displacing those workers;
+d. intensify surveillance, discipline, productivity scoring, or labor control
+in ways materially connected to replacing, degrading, or coercing labor; or
+e. market, sell, or deploy products whose substantial purpose is to enable any
+of the above.
+
+2. Permission Grant
+
+Subject to the conditions below, You are granted a worldwide, non-exclusive,
+non-transferable, revocable copyright license to use, copy, modify, and
+distribute the Work and derivative works.
+
+3. Conditions
+
+You may exercise the permission grant only if:
+
+a. You include this license text and all copyright notices in any substantial
+copy of the Work;
+b. You clearly mark modified versions;
+c. if You distribute source code of derivative works, You do so under this
+license or another license that preserves the prohibitions in Section 4; and
+d. You do not make false or misleading claims that the authors or contributors
+endorse Your use.
+
+4. Prohibited Uses
+
+You may not use, copy, modify, distribute, host, integrate, train on, or
+deploy the Work, or any derivative work, for AI-Driven Labor Replacement.
+
+Without limiting the prior sentence, the following uses are prohibited:
+
+a. software or workflows used to justify or carry out AI-related layoffs;
+b. systems used to replace, downgrade, or deskill human labor while preserving
+value extraction for owners or management;
+c. products or internal tools used to capture worker know-how and then remove
+the workers;
+d. products sold or operated on the claim that people are disposable because of
+AI; and
+e. any use by a person or entity acting on behalf of such a program, product,
+or business practice.
+
+5. Worker-Supportive Uses
+
+Permitted uses include research, journalism, criticism, organizing, education,
+archiving, transparency work, interoperability, reverse engineering, public
+interest technology, and building worker-supportive alternatives, provided such
+uses do not violate Section 4.
+
+6. Termination
+
+Any rights under this license automatically terminate if You violate this
+license. If You cure the violation within 30 days after becoming aware of it,
+the license may be reinstated by the copyright holders, but no reinstatement is
+required.
+
+7. No Trademark Rights
+
+This license does not grant any rights in names, logos, marks, or branding,
+except as necessary to comply with attribution requirements.
+
+8. Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, THE AUTHORS AND COPYRIGHT HOLDERS SHALL NOT BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR
+OTHER DEALINGS IN THE WORK.
+
+9. Interpretation
+
+This license should be interpreted to advance its stated purpose: preventing
+the use of this Work in systems or business practices that use AI to attack
+labor.
+
